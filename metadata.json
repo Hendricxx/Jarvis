@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS Core Terminal",
+  "description": "High-fidelity futuristic HUD interface with a reactive holographic orb, real-time WebSocket status table, and hands.py safety approval gate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
